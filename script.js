@@ -9,7 +9,7 @@
 const SITE_CONFIG = {
   brandName: "rohitwritting",
   telegramUrl: "https://t.me/+3CCDixXOkgI4M2I1",
-  metaPixelId: ""
+  metaPixelId: "1874967913853896"
 };
 
 (function initLandingPage() {
