@@ -2016,6 +2016,10 @@ a {
   font-size: 1.15rem;
 }
 
+.platforms-grid--compact {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 980px) {
   .hero__grid,
@@ -2058,6 +2062,7 @@ a {
 
   .pricing-grid,
   .platforms-grid,
+  .platforms-grid--compact,
   .features-grid,
   .steps-grid,
   .testimonials-grid,
