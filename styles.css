@@ -2020,6 +2020,70 @@ a {
   grid-template-columns: repeat(2, 1fr);
 }
 
+/* Ultra-Compact Landing Overrides */
+.hero--compact {
+  padding: 38px 0 36px;
+}
+
+.section--compact {
+  padding: 42px 0;
+}
+
+.steps-grid--compact {
+  margin-bottom: 24px;
+}
+
+.step-card--compact {
+  padding: 18px 20px;
+}
+
+.step-card--compact .step-num {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.order-panel--compact {
+  align-items: center;
+}
+
+.compact-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--text-soft);
+}
+
+.compact-checklist li {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.compact-checklist li strong {
+  color: var(--text);
+}
+
+.compact-form-actions {
+  margin-top: 18px;
+}
+
+.tg-float__tooltip {
+  opacity: 0;
+  transform: translateX(6px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.tg-float:hover .tg-float__tooltip,
+.tg-float:focus-visible .tg-float__tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 980px) {
   .hero__grid,
